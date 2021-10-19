@@ -7,4 +7,6 @@
 7.lancer le raspberry pi se connecter pi raspberry
 8.taper raspbi-config puis aller dans les réglage pour se connecter au wifi
 9.installer nmtui apt-get install network-manager
+10.verifier la version de pyton avec la commande pyton 3
+11. installer le package pytonpip
 10.se connecter en ssh avec ssh pi@ip_raspberry
