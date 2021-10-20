@@ -17,5 +17,5 @@ System Options > Wireless LAN
 > python3 --version 
 Python doit être au moins en version > 3.7.3
 11. Installer les dépendances de python nécessaires au fonctionnement des capteurs 
-> pip3 install gpio
-> pip3 install Adafruit_DHT
+> pip3 install gpio(pour contrôler les pine individuellement)
+> pip3 install Adafruit_DHT(pour gérer le capteur de température et humidité)
