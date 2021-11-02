@@ -64,3 +64,9 @@ le chemin doit être le suivant :
 > sudo systemctl daemon-reload
 
 > sudo systemctl enable ButtonService
+
+18. Mise en place de la configuration du hotspot wifi
+> sudo hotspot setup
+
+vous pouvez modifier la configuration du hotspot wifi (nom / mot de passe ...) en modifiant le fichier hostapd.conf
+> sudo nano /etc/hostapd/hostapd.conf 
