@@ -26,6 +26,7 @@ Pour se connecter :
 > sudo raspi-config > system options > boot auto login > console autologin
 
 Redémarrez votre pi
+
 12 Il faut maintenant installer les utilitaires utiles au hotspot wifi
 > cd /usr/local/sbin
 
