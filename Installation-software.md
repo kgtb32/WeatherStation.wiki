@@ -55,11 +55,11 @@ le chemin doit être le suivant :
 16. Installation des librairies python
 > sudo pip3 install dht11 board Adafruit_CircuitPython_BMP280 flask
 17. Mise en place des services
-> cp ~/WeatherStation/raspberry/hotspot-wifi/weatherstation.service /lib/systemd/system/
+> sudo cp ~/WeatherStation/raspberry/hotspot-wifi/weatherstation.service /lib/systemd/system/
 
-> cp ~/WeatherStation/raspberry/hotspot-wifi/ButtonService.service /lib/systemd/system/
+> sudo cp ~/WeatherStation/raspberry/hotspot-wifi/ButtonService.service /lib/systemd/system/
 
-> cp ~/WeatherStation/raspberry/hotspot-wifi/hotspot-wifi.service /lib/systemd/system/
+> sudo cp ~/WeatherStation/raspberry/hotspot-wifi/hotspot-wifi.service /lib/systemd/system/
 
 > sudo systemctl daemon-reload
 
