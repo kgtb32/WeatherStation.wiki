@@ -70,3 +70,17 @@ le chemin doit être le suivant :
 
 vous pouvez modifier la configuration du hotspot wifi (nom / mot de passe ...) en modifiant le fichier hostapd.conf
 > sudo nano /etc/hostapd/hostapd.conf 
+
+## Installation par méthode dd
+La méthode d'installation par la commande `dd` sera utilisée si vous disposez d'un blocage lors de l'installation ou si vous ne souhaitez pas installer par vous même la station météo.
+Cette méthode à été testée sous **linux** avec un **raspberry pi 3b+**
+
+
+
+1. Téléchargez votre image disque depuis ce github
+2. repérez l'uid de votre carte micro SD. 
+> lsblk
+3. executez la commande suivante en remplaçant <UID> par l'ui de votre disque.
+> sudo dd if=<image disque> of=/dev/<uid> bs=4M
+
+ATTENTION ! Avant d'executer cette commande, veillez à bien utiliser le bon disque dur (vérifiez 3x au minimum)
